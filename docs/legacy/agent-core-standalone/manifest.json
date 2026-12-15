@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "audited_on": "2026-12-15",
+  "source_repository": "Kosta-Labs/agent-core",
+  "source_branch": "master",
+  "source_commit": "7e59103e9743dfb35c5521c3500920b57ebf9aab",
+  "canonical_repository": "Kosta-Labs/ai-dev-orchestration-system",
+  "canonical_directory": "agent-core",
+  "canonical_base_commit": "445565b9852fbee12520c171d8c51852523c2662",
+  "source_repository_deleted": false,
+  "history_preservation": "Original repository and original commit retained. This is a content consolidation; Git histories were not rewritten or merged.",
+  "summary": {
+    "identical": 35,
+    "changed_preserved_as_reference": 3,
+    "standalone_only": 6,
+    "canonical_only": 5
+  },
+  "files": [
+    {
+      "source_path": ".github/workflows/test.yml",
+      "source_blob_sha": "0c28f337b14a65860356907fa1bd6c4ffcb6e34b",
+      "preserved_path": "docs/legacy/agent-core-standalone/.github/workflows/test.yml",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": ".gitignore",
+      "source_blob_sha": "3af04d77a9f9b4dc351ba856a4c4754a5e959b9c",
+      "preserved_path": "docs/legacy/agent-core-standalone/.gitignore",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": ".opencodeignore",
+      "source_blob_sha": "f9c0a5f3450395bd77798fca5b474e082b3c2755",
+      "preserved_path": "docs/legacy/agent-core-standalone/.opencodeignore",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": ".work/issues/.gitkeep",
+      "source_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "preserved_path": "docs/legacy/agent-core-standalone/.work/issues/.gitkeep",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "CONTRIBUTING.md",
+      "source_blob_sha": "353f2c30c8c5096e6628b24c0e5f73cad6138e4a",
+      "preserved_path": "docs/legacy/agent-core-standalone/CONTRIBUTING.md",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "README.md",
+      "source_blob_sha": "539faf8ddf0e20a7c36154252ca39355296d6c65",
+      "preserved_path": "agent-core/README.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "config/agents.json",
+      "source_blob_sha": "f19a63c5da856b2d86392854cbd2aa24718f95e1",
+      "preserved_path": "agent-core/config/agents.json",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "config/pipeline.json",
+      "source_blob_sha": "3ef4c681e2e30b2e6934f789f0997cd058617f0a",
+      "preserved_path": "agent-core/config/pipeline.json",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "opencode.jsonc",
+      "source_blob_sha": "75ee24d77d31c1004f0bcb0d6fc6d447ef696c71",
+      "preserved_path": "docs/legacy/agent-core-standalone/opencode.jsonc",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "package.json",
+      "source_blob_sha": "57cff7024805c1cfc0c083ce1aeef02c51f81a92",
+      "preserved_path": "agent-core/package.json",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/agents/architect.js",
+      "source_blob_sha": "c8c7ea94e17bd452f5c930650342253f776f3109",
+      "preserved_path": "agent-core/src/agents/architect.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/agents/backend.js",
+      "source_blob_sha": "af7621a32d989c2f61b7c127fd913876737fd37a",
+      "preserved_path": "agent-core/src/agents/backend.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/agents/frontend.js",
+      "source_blob_sha": "4ac70c27d000eddc45e5deb96ac279d8d86e7c0b",
+      "preserved_path": "agent-core/src/agents/frontend.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/agents/qa.js",
+      "source_blob_sha": "21403a3dfbce093b5a367eafb207bd53d68cfc5e",
+      "preserved_path": "agent-core/src/agents/qa.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/agents/reviewer.js",
+      "source_blob_sha": "574c095726ce2312c0a8a8acb57128ae9f388544",
+      "preserved_path": "agent-core/src/agents/reviewer.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/bridge/agent-mapper.js",
+      "source_blob_sha": "f46952cabf303689967fb4cf1f439f94e0374d7e",
+      "preserved_path": "agent-core/src/bridge/agent-mapper.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/bridge/index.js",
+      "source_blob_sha": "88669fe3d4615fbf7e3bc75d2becb54cfda55451",
+      "preserved_path": "agent-core/src/bridge/index.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/bridge/pipeline-mapper.js",
+      "source_blob_sha": "55275d54f8ae43a7dcbb3e704df4c437cf7b4820",
+      "preserved_path": "agent-core/src/bridge/pipeline-mapper.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/bridge/template-adapter.js",
+      "source_blob_sha": "688cd2388e8b159563b8eb46068a82d4349b01ca",
+      "preserved_path": "agent-core/src/bridge/template-adapter.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/core/agent.js",
+      "source_blob_sha": "ea306368a14c3b8becb16ff3e84271f5203e82b3",
+      "preserved_path": "agent-core/src/core/agent.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/core/orchestrator.js",
+      "source_blob_sha": "a88e0247b489efde166d947b0cb82ab39cb69c01",
+      "preserved_path": "agent-core/src/core/orchestrator.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/core/pipeline.js",
+      "source_blob_sha": "9a590916f8ae27a3204f39739685e27696ee68ca",
+      "preserved_path": "agent-core/src/core/pipeline.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/logs/logger.js",
+      "source_blob_sha": "e9b8fbac96b503fca9012f719a164358250cea6c",
+      "preserved_path": "agent-core/src/logs/logger.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/shared/context.js",
+      "source_blob_sha": "629c12586410f2bd6cb7df9a01dca1bc0ce4c8c9",
+      "preserved_path": "agent-core/src/shared/context.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/shared/memory.js",
+      "source_blob_sha": "94f8570ff1b447026b8889ac980dc4de782caaca",
+      "preserved_path": "agent-core/src/shared/memory.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/telemetry/error-collector.js",
+      "source_blob_sha": "af6f36991fb1d9c56b94caac68ab6e0bb2c57a3c",
+      "preserved_path": "docs/legacy/agent-core-standalone/src/telemetry/error-collector.js.snapshot",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "src/telemetry/error-logger.js",
+      "source_blob_sha": "124a73ebb9f6d123d98db1ae588cadbdcddf25a9",
+      "preserved_path": "agent-core/src/telemetry/error-logger.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/telemetry/fallback-storage.js",
+      "source_blob_sha": "c25344ac02b59fffb13c8da3eba693667652fe05",
+      "preserved_path": "agent-core/src/telemetry/fallback-storage.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/telemetry/hooks.js",
+      "source_blob_sha": "4c8cdb4279a72119d0d2ed1fb47c304affe3681d",
+      "preserved_path": "docs/legacy/agent-core-standalone/src/telemetry/hooks.js.snapshot",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "src/telemetry/index.js",
+      "source_blob_sha": "4d577b25aaae18442059b9c55d58a81f8b1b6f96",
+      "preserved_path": "agent-core/src/telemetry/index.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/telemetry/transport.js",
+      "source_blob_sha": "48c27638729cd393b21d41ac54f28ece582a7b9f",
+      "preserved_path": "docs/legacy/agent-core-standalone/src/telemetry/transport.js.snapshot",
+      "role": "historical_reference"
+    },
+    {
+      "source_path": "src/templates/engine.js",
+      "source_blob_sha": "d5d5a7124ab218b6a3b35aa495093c6f35f8af63",
+      "preserved_path": "agent-core/src/templates/engine.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/templates/index.js",
+      "source_blob_sha": "df4d76f3d4414ba0b3d34c06f2feb4b179fa8757",
+      "preserved_path": "agent-core/src/templates/index.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/templates/loader.js",
+      "source_blob_sha": "a90f98b8f1e73153d1c6e82aceb5d759e6ee2f4f",
+      "preserved_path": "agent-core/src/templates/loader.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "src/templates/registry.js",
+      "source_blob_sha": "b7d5d5a6e73002c9788d6fa092a4b3b70ae90d76",
+      "preserved_path": "agent-core/src/templates/registry.js",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/architecture.md",
+      "source_blob_sha": "db1bac7b6be2ca555b30e96ae7ebe0a099d56e6d",
+      "preserved_path": "agent-core/templates/architecture.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/backend-api.md",
+      "source_blob_sha": "b69f456c5e76a12616ca2fcc1e384cf52440e9f5",
+      "preserved_path": "agent-core/templates/backend-api.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/context.md",
+      "source_blob_sha": "fd87812f2ce6118490f87e91b9b17407f5f155b9",
+      "preserved_path": "agent-core/templates/context.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/decisions.md",
+      "source_blob_sha": "ff6b1d5b020b9a87033e7596e26989d1e21b1ecf",
+      "preserved_path": "agent-core/templates/decisions.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/frontend-ui.md",
+      "source_blob_sha": "04e42ff85f1e7ae0d6d9a0b197a9eb62e3656d95",
+      "preserved_path": "agent-core/templates/frontend-ui.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/plan.md",
+      "source_blob_sha": "3a7b8c0471a6bc4421d55e0a658a0d731b960f91",
+      "preserved_path": "agent-core/templates/plan.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/qa-tests.md",
+      "source_blob_sha": "e369b3725791b3cbd09cdf9d9fb91f8380184ffe",
+      "preserved_path": "agent-core/templates/qa-tests.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "templates/review.md",
+      "source_blob_sha": "85bf83b3b14ad9f9f5cd64961f1c65f55254673a",
+      "preserved_path": "agent-core/templates/review.md",
+      "role": "existing_embedded_module"
+    },
+    {
+      "source_path": "tests/run.js",
+      "source_blob_sha": "3fe00fa64431bd87626a8bbe85756ed77d1ce2e8",
+      "preserved_path": "agent-core/tests/run.js",
+      "role": "existing_embedded_module"
+    }
+  ],
+  "canonical_only_files": [
+    {
+      "path": "agent-core/src/task-queue/error-capture.js",
+      "blob_sha": "279a98bf9d3d692f8875952edfda93d19bd31376"
+    },
+    {
+      "path": "agent-core/src/task-queue/index.js",
+      "blob_sha": "b7b0d25ef5f7a7659569f6877f568bc5cff25e42"
+    },
+    {
+      "path": "agent-core/src/task-queue/task-normalizer.js",
+      "blob_sha": "63511558179c2654bee38ca9e99b66c9232cf5c6"
+    },
+    {
+      "path": "agent-core/src/task-queue/task-runner.js",
+      "blob_sha": "5087b2ffa12be3ca7f0c5235d309d287d63bb6f3"
+    },
+    {
+      "path": "agent-core/src/task-queue/task-schema.js",
+      "blob_sha": "155ea2a217395a1063a46df9cc2c835bef57786a"
+    }
+  ],
+  "runtime_tests_executed": false
+}

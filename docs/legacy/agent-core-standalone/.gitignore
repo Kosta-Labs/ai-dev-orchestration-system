@@ -1,0 +1,5 @@
+node_modules/
+.work/issues/*/logs/
+.work/issues/*/shared/*.json
+.env
+*.log

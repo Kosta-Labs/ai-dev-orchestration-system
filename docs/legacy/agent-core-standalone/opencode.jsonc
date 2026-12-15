@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/schema.json",
+  "indexing": {
+    "exclude": [
+      ".work/issues/*/logs/**",
+      ".work/issues/*/shared/*.json",
+      "**/*.log"
+    ]
+  }
+}

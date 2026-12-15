@@ -1,0 +1,4 @@
+# agent-core: exclude runtime output
+.work/issues/*/logs/
+.work/issues/*/shared/*.json
+**/*.log

@@ -1,58 +1,47 @@
 # AI Dev Orchestration System
 
-[![GitHub release](https://img.shields.io/github/v/release/Konstantin2005/ai-dev-orchestration-system)](https://github.com/Konstantin2005/ai-dev-orchestration-system/releases)
+**Experimental Node.js project for GitHub Issue → agent workflow → pull request orchestration.**
 
-Multi-agent AI engineering team simulation system. GitHub Issue → multi-agent pipeline → PR.
+The repository contains a CLI, GitHub and local-filesystem adapters, a LangGraph workflow, output validation, file-writing components, and an embedded Agent Core module. It is a prototype for exploring these boundaries; a complete autonomous development cycle has not been demonstrated by this cleanup.
 
-## Architecture
+## Project map
 
-```
-/core       — orchestrator engine, agent definitions, rules
-/runtime    — execution model, context system, validation
-/engine     — multi-platform bootstrap, platform adapter
-/workflows  — GitHub Actions CI/CD
-/workspace  — generated issue workspaces (auto)
-/templates  — agent role templates
-/docs       — architecture, decisions, migration
-```
+| Area | Purpose |
+| --- | --- |
+| [`bin/`](bin/) | CLI entrypoint |
+| [`runtime/`](runtime/) | CLI, adapters, graph execution, validation and execution components |
+| [`agent-core/`](agent-core/) | Canonical embedded Agent Core implementation |
+| [`adapters/`](adapters/) | Integration adapters |
+| [`test/`](test/) | Component tests |
+| [`docs/`](docs/) | Architecture and integration notes |
 
-## Pipeline
+## Agent Core lives here
 
-```
-Issue → Orchestrator → Architect → Backend + Frontend → QA → Reviewer → PR → Merge
-```
+The earlier [standalone Agent Core](https://github.com/Kosta-Labs/agent-core) is historical. Its shared implementation already existed in `agent-core/`; the remaining standalone configuration and older telemetry versions are now preserved with exact source hashes.
 
-## Single Execution Pipeline
+Read the [consolidation inventory](docs/agent-core-inventory.md) and [source manifest](docs/legacy/agent-core-standalone/manifest.json). Existing runtime code and source history were preserved.
 
-The system now uses a **single, deterministic execution path** (no fallback):
+## Status and limitations
 
-```
-Issue → Bridge Adapter → LangGraph → Agents → Validation → File Writer → PR → DONE
-```
+- Some orchestration stages are placeholders: the implementation and test stages in [`agent-runtime.js`](runtime/orchestration/agent-runtime.js) update progress and logs without doing the work their messages describe.
+- The [executor](runtime/sandbox/executor.js) uses child processes in a temporary directory. It is not a security sandbox.
+- The embedded telemetry hook has a known private-field syntax issue. The presence of tests does not establish that every runtime path passes.
 
-All legacy fallback code has been removed per the Single Brain architecture constraint. Any execution error stops the pipeline explicitly — no silent failures, no alternative generation paths.
+These limitations are visible in the reviewed source. No claim is made here that the current full pipeline or test suite passes.
 
-## Multi-Platform
+## Development
 
-Use the AI engine as a **git submodule** in any repository. Each project pins a version, the engine auto-detects language and framework, and generated code lands directly in the project tree.
+The package declares Node.js 18 or newer. From a local development checkout:
 
-```
-your-project/
-├── src/
-├── tests/
-├── .github/workflows/agent-run.yml   ← workflow from engine
-└── .ai-system/                        ← pinned engine version
-    ├── core/
-    ├── runtime/
-    ├── engine/
-    └── workflows/
+```bash
+npm install
+npm test
 ```
 
-Two execution modes:
+These are the package's development commands, not a report of a successful run. Review configuration and the limitations above before running agent workflows.
 
-| Mode | Description |
-|------|-------------|
-| **Standalone** | Engine runs in its own repo (current default). Workspace created under `workspace/issues/`. |
-| **Submodule** | Engine runs inside a parent project. Generated code mapped via path-resolver to the parent repo's directories. |
+See [AI_README.md](AI_README.md) for the existing integration guide. Architectural goals and documented future behavior should be checked against the actual code.
 
-See [`AI_README.md`](AI_README.md) for the full integration guide — installation, configuration, versioning, security, and uninstallation.
+## License
+
+[MIT](LICENSE)
